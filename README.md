@@ -64,7 +64,6 @@ Olá! Sou o **Guilherme**, desenvolvedor de software apaixonado por construir so
 | [🎓 Aps4Semestre](https://github.com/Steinert999/Aps4Semestre) | Projeto acadêmico do 4º semestre | Java |
 | [⚙️ Escalonador](https://github.com/Steinert999/Escalonador) | Simulador de escalonamento de processos | Java |
 | [🌐 APS_5_Semestre](https://github.com/Steinert999/APS_5_Semestre) | Projeto acadêmico do 5º semestre | JavaScript |
-| [🧠 Exame_Prolog](https://github.com/Steinert999/Exame_Prolog) | Resolução de exercícios com Prolog | Java |
 
 ---
 
