@@ -1,13 +1,11 @@
 <div align="center">
 
-```
             ╔══════════════════════════════════════════════════════════════╗
             ║                                                              ║
             ║         GUILHERME STEINERT DE AZEVEDO                        ║
             ║         Software Developer · Java & Spring · Angular         ║
             ║                                                              ║
             ╚══════════════════════════════════════════════════════════════╝
-```
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6DB33F&center=true&vCenter=true&width=600&lines=Back-end+Developer+%F0%9F%96%A5%EF%B8%8F;Java+%2B+Spring+Boot+enthusiast+%E2%98%95;Angular+%2B+TypeScript+on+the+front+%F0%9F%94%A5;Always+building+something+new+%F0%9F%9A%80)](https://git.io/typing-svg)
 
